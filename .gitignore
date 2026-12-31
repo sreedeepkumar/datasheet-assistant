@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Datasheet PDFs
+data/
+
+# Local IDE settings
+.vscode/
